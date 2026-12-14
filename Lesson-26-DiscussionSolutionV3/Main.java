@@ -17,14 +17,14 @@ class Main {
     sub[4] = 'u';
 
     char[] sub2 = new char[5];
-    sub2[0] = '\u2663';  // Club
-    sub2[1] = '\u2660';  // Heart
-    sub2[2] = '\u2665';  // Spade
-    sub2[3] = '\u2666';  // Diamond
-    sub2[4] = '\u2836';  // Bralle symbol
+    sub2[0] = 'u2663';  // Club
+    sub2[1] = 'u2660';  // Heart
+    sub2[2] = 'u2665';  // Spade
+    sub2[3] = 'u2666';  // Diamond
+    sub2[4] = 'u2836';  // Bralle symbol
 
     print(indexOf('e',sub));
-    print(indexOf('\u2836',sub2));
+    print(indexOf('u2836',sub2));
     
     String file = Input.readFile("Original.txt");
     String encodedMsg = subEncryption(file,sub,sub2);
@@ -38,7 +38,7 @@ class Main {
 
   String subEncryption(String s, char[] sub, char[] sub2){
     String bld="";
-    char ch ='\0';
+    char ch ='0';
     int index=0;
     for(int x=0; x<=s.length()-1; x++){
       ch=s.charAt(x);
