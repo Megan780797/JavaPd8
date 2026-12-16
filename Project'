@@ -24,6 +24,19 @@ String letter(String txt){
   }
   return bld;
 }
+//Level 2
+void int(){
+print (letter(msg));
+String msg="watermelon";
+String letter(String txt){
+  String bld="";
+  for (int i = 0; i < letters.length - 1; i += 2) {
+    char=letters[i];
+     letters[i] = letters[i + 1];
+       letters[i + 1] =+1
+}
+}
+}
 void init(){
   print(letter(msg));
   char[] sub= new char[12];
